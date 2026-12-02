@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-21",
+  "updated": "2026-12-02",
   "lanes": [
     {
       "id": "pro",
@@ -198,7 +198,44 @@
       "flag": "It was a Pro Tour stop in 2025. Its 2026 tour status was not confirmed.",
       "scoresUrl": "https://scores.waterskiresults.com/default?YR=26&RG=&sanctionId=26C040",
       "imageCredit": "@matthewleach.photography, via Baseline",
-      "imageUrl": "https://www.baselinewaterski.com/wp-content/uploads/2025/08/SnapInsta.to_520535367_17845130178532078_1826697838548486296_n-1024x1024.jpg"
+      "imageUrl": "https://www.baselinewaterski.com/wp-content/uploads/2025/08/SnapInsta.to_520535367_17845130178532078_1826697838548486296_n-1024x1024.jpg",
+      "results": [
+        {
+          "name": "Men's jump",
+          "entries": [
+            {
+              "place": 1,
+              "name": "Joel Poland"
+            },
+            {
+              "place": 2,
+              "name": "Jack Critchley"
+            },
+            {
+              "place": 3,
+              "name": "Lucas Carter"
+            }
+          ]
+        },
+        {
+          "name": "Women's jump",
+          "entries": [
+            {
+              "place": 1,
+              "name": "Aliaksandra Danisheuskaya"
+            },
+            {
+              "place": 2,
+              "name": "Nellie Allard"
+            },
+            {
+              "place": 3,
+              "name": "Regina Jaquess"
+            }
+          ]
+        }
+      ],
+      "resultsUrl": "https://www.iwwfed-ea.org/classic/26/26USA118/men_jump_results.pdf"
     },
     {
       "id": "pro-monaco-waterski-cup-2026",
