@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-20",
+ "updated": "2026-12-03",
  "sources": {
   "protour": {
    "name": "Waterski Pro Tour",
@@ -297,7 +297,7 @@
    "discipline": "S",
    "gender": "M",
    "title": "Men's slalom",
-   "subtitle": "IWWF weekly list, updated Oct 7, 2026. Ranked on each skier's two best scores.",
+   "subtitle": "IWWF weekly list, updated Nov 30, 2026. Ranked on each skier's two best scores.",
    "entries": [
     {
      "rank": 1,
@@ -350,22 +350,22 @@
     },
     {
      "rank": 8,
+     "name": "Lucas Cornale",
+     "country": "AUS",
+     "value": "5.00 @ 10.25m",
+     "detail": "4.00 @ 10.25m"
+    },
+    {
+     "rank": 9,
      "name": "Matteo Luzzeri",
      "country": "ITA",
      "value": "5.00 @ 10.25m",
      "detail": "3.00 @ 10.25m"
     },
     {
-     "rank": 9,
+     "rank": 10,
      "name": "Tim Törnquist",
      "country": "SWE",
-     "value": "4.00 @ 10.25m",
-     "detail": "4.00 @ 10.25m"
-    },
-    {
-     "rank": 10,
-     "name": "Cole McCormick",
-     "country": "CAN",
      "value": "4.00 @ 10.25m",
      "detail": "4.00 @ 10.25m"
     }
@@ -377,7 +377,7 @@
    "discipline": "S",
    "gender": "W",
    "title": "Women's slalom",
-   "subtitle": "IWWF weekly list, updated Oct 7, 2026. Ranked on each skier's two best scores.",
+   "subtitle": "IWWF weekly list, updated Nov 30, 2026. Ranked on each skier's two best scores.",
    "entries": [
     {
      "rank": 1,
@@ -395,30 +395,30 @@
     },
     {
      "rank": 3,
+     "name": "Alexandra Garcia",
+     "country": "USA",
+     "value": "1.00 @ 10.25m",
+     "detail": "5.00 @ 10.75m"
+    },
+    {
+     "rank": 4,
      "name": "Allie Nicholson",
      "country": "USA",
      "value": "1.00 @ 10.25m",
      "detail": "4.00 @ 10.75m"
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Elizabeth Montavon",
      "country": "USA",
      "value": "0.50 @ 10.25m",
      "detail": "4.00 @ 10.75m"
     },
     {
-     "rank": 5,
+     "rank": 6,
      "name": "Kennedy Hansen",
      "country": "USA",
      "value": "5.00 @ 10.75m",
-     "detail": "4.00 @ 10.75m"
-    },
-    {
-     "rank": 6,
-     "name": "Alexandra Garcia",
-     "country": "USA",
-     "value": "4.00 @ 10.75m",
      "detail": "4.00 @ 10.75m"
     },
     {
@@ -430,24 +430,24 @@
     },
     {
      "rank": 8,
-     "name": "Whitney McClintock Rini",
-     "country": "CAN",
-     "value": "4.00 @ 10.75m",
-     "detail": "3.50 @ 10.75m"
-    },
-    {
-     "rank": 9,
      "name": "Alexia Abelson",
      "country": "USA",
      "value": "4.00 @ 10.75m",
      "detail": "3.00 @ 10.75m"
     },
     {
-     "rank": 10,
+     "rank": 9,
      "name": "Sade Ferguson",
      "country": "AUS",
      "value": "3.50 @ 10.75m",
-     "detail": "3.50 @ 10.75m"
+     "detail": "3.00 @ 10.75m"
+    },
+    {
+     "rank": 10,
+     "name": "Neilly Ross",
+     "country": "CAN",
+     "value": "3.00 @ 10.75m",
+     "detail": "3.00 @ 10.75m"
     }
    ]
   },

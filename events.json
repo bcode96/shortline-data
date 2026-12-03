@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "lanes": [
     {
       "id": "pro",
@@ -499,9 +499,39 @@
       "flag": "It was a Pro Tour stop in 2025. Its 2026 tour status was not confirmed.",
       "scoresUrl": "https://scores.waterskiresults.com/default?YR=27&RG=&sanctionId=27S022",
       "imageCredit": "waterskiprotour.com",
-      "resultsUrl": "https://www.iwwfed-ea.net/classic/26USA078/",
+      "resultsUrl": "https://www.wctv.tv/2026/09/14/charlie-ross-jaimee-bull-win-mens-womens-finals-lake-38-pro-am/",
       "replayUrl": "https://www.youtube.com/watch?v=Dd8udX8VCng",
-      "imageUrl": "https://static.wixstatic.com/media/006129_7f12b1034e6a40069a3807adf0c78fdc~mv2.png/v1/fill/w_1400,h_932,al_c,q_85/Regina%20Jaquess%20-%20Lake%2038.jpg"
+      "imageUrl": "https://static.wixstatic.com/media/006129_7f12b1034e6a40069a3807adf0c78fdc~mv2.png/v1/fill/w_1400,h_932,al_c,q_85/Regina%20Jaquess%20-%20Lake%2038.jpg",
+      "results": [
+        {
+          "name": "Men's slalom",
+          "entries": [
+            {
+              "place": 1,
+              "name": "Charlie Ross",
+              "score": "5 @ 10.25m"
+            }
+          ]
+        },
+        {
+          "name": "Women's slalom",
+          "entries": [
+            {
+              "place": 1,
+              "name": "Jaimee Bull",
+              "score": "1 @ 10.25m"
+            },
+            {
+              "place": 2,
+              "name": "Regina Jaquess"
+            },
+            {
+              "place": 3,
+              "name": "Allie Nicholson"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "pro-mastercraft-pro-2026",
@@ -711,10 +741,11 @@
       ],
       "lane": "pro",
       "end": "2026-10-04",
-      "note": "Slalom only.",
-      "flag": "It was a Pro Tour stop in 2024. Its 2026 tour status was not confirmed.",
+      "note": "Cancelled. Was to be slalom only.",
+      "flag": "The IWWF event system lists this tournament as cancelled.",
       "imageCredit": "Robert Hazelwood, via Baseline (2024 Miami Pro)",
-      "imageUrl": "https://www.baselinewaterski.com/wp-content/uploads/2024/11/download.jpeg"
+      "imageUrl": "https://www.baselinewaterski.com/wp-content/uploads/2024/11/download.jpeg",
+      "url": "https://ems.iwwf.sport/Competitions/Details?Id=4fb8afdd-2e08-4a88-99b1-7253ea5a2cf4"
     },
     {
       "id": "wws-wws-granite-cup-2026",
@@ -811,7 +842,8 @@
       "end": "2026-09-12",
       "note": "USA Water Ski lists this weekend as Sept. 11 to 13.",
       "imageUrl": "https://i0.wp.com/clubs.wsconnect.io/wp-content/uploads/2025/01/JH99585-copy-scaled-1-2000x1334.jpg?w=1400",
-      "imageCredit": "World Water Skiers (2025 Travers Cup)"
+      "imageCredit": "World Water Skiers (2025 Travers Cup)",
+      "flag": "The WWS 2026 tour page does not list this stop. It gives the Florida Cup (Sept. 5 to 6, Ski Fluid, Polk City) as the final stop."
     },
     {
       "id": "naut-botaski-proam-2026",
@@ -1060,7 +1092,7 @@
     {
       "id": "naut-moomba-masters-2027",
       "name": "Moomba Masters",
-      "start": "2027-03-04",
+      "start": "2027-03-05",
       "place": "Yarra River, Melbourne, Australia",
       "disciplines": [
         "S",
@@ -1072,7 +1104,9 @@
       "note": "Fourth stop of the World Series, inside the Moomba Festival. Champions earn Masters invitations.",
       "url": "https://www.moombamasters.com.au/",
       "imageUrl": "https://www.baselinewaterski.com/wp-content/uploads/2025/03/482027692_1056344996303091_2171812157741985277_n.jpg",
-      "imageCredit": "Moomba Masters, via Baseline (2025)"
+      "imageCredit": "Moomba Masters, via Baseline (2025)",
+      "watchText": "Webcast on the Moomba Masters TV YouTube channel",
+      "watchUrl": "https://www.youtube.com/@MOOMBAMASTERSTV"
     },
     {
       "id": "naut-masters-lcq-2027",
@@ -1638,7 +1672,7 @@
       "id": "worlds-under-21-world-championships-2027",
       "name": "Under-21 World Championships",
       "start": "2027-01-10",
-      "place": "Peru",
+      "place": "Bujama Lacus, Mala, Peru",
       "disciplines": [
         "S",
         "T",
@@ -1647,9 +1681,9 @@
       ],
       "lane": "worlds",
       "end": "2027-01-16",
-      "note": "City to be confirmed.",
       "imageUrl": "https://www.baselinewaterski.com/wp-content/uploads/2025/08/SnapInsta.to_527741535_18518140663039575_5217488367475589464_n.jpg",
-      "imageCredit": "@johnnyhayward_photo, via Baseline (2025 U21 Worlds)"
+      "imageCredit": "@johnnyhayward_photo, via Baseline (2025 U21 Worlds)",
+      "url": "https://ems.iwwf.sport/Competitions/Details?Id=3e4306b8-9ff7-4a07-9707-e37cabd34656"
     },
     {
       "id": "worlds-world-waterski-championships-2027",
