@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "sources": {
   "protour": {
    "name": "Waterski Pro Tour",
@@ -311,7 +311,7 @@
      "name": "Frederick Winter",
      "country": "GBR",
      "value": "1.50 @ 9.75m",
-     "detail": "1.50 @ 9.75m"
+     "detail": "1.00 @ 9.75m"
     },
     {
      "rank": 3,
@@ -338,7 +338,7 @@
      "rank": 6,
      "name": "Dane Mechler",
      "country": "USA",
-     "value": "0.50 @ 9.75m",
+     "value": "5.50 @ 10.25m",
      "detail": "5.00 @ 10.25m"
     },
     {
